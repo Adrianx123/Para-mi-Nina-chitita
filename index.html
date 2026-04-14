@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ El Cosmos de Nosotros</title>
+    <meta name="description" content="Un viaje cósmico interactivo de amor">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@200;300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Main Canvas -->
+    <canvas id="cosmos"></canvas>
+
+    <!-- Text Overlays -->
+    <div class="text-layer" id="text-layer">
+
+        <!-- Scene 0: Void -->
+        <div class="scene-text" data-start="0.0" data-end="0.13">
+            <h1 class="text-glow text-xl">Hubo un tiempo en que no te conocía...</h1>
+            <p class="text-soft text-md">y mi mundo era solo oscuridad y silencio</p>
+        </div>
+
+        <!-- Scene 1: Origin -->
+        <div class="scene-text" data-start="0.14" data-end="0.27">
+            <p class="text-glow text-lg">Pero mi corazón ya presentía algo...</p>
+            <p class="text-soft text-md">latía diferente, como preparándose para ti</p>
+        </div>
+
+        <!-- Scene 2: Collision -->
+        <div class="scene-text" data-start="0.28" data-end="0.39">
+            <p class="text-glow text-lg">Y cuando apareciste en mi vida</p>
+            <p class="text-accent text-xl">todo cobró sentido de golpe ✦</p>
+        </div>
+
+        <!-- Scene 3: Nebula -->
+        <div class="scene-text nebula-text" data-start="0.40" data-end="0.54">
+            <p class="text-glow text-lg">Desliza y dibuja nuestros sueños...</p>
+            <p class="text-soft text-sm nebula-sub">cada instante contigo es arte puro</p>
+        </div>
+
+        <!-- Scene 4: Stars -->
+        <div class="scene-text" data-start="0.55" data-end="0.69">
+            <p class="text-glow text-lg">Todo lo que amo de ti brilla aquí...</p>
+            <p class="text-soft text-md">un cielo entero hecho de razones ✦</p>
+        </div>
+
+        <!-- Scene 5: Galaxy -->
+        <div class="scene-text" data-start="0.71" data-end="0.84">
+            <p class="text-glow text-lg">Eres mi lugar seguro</p>
+            <p class="text-soft text-md">mi calma en el caos, mi hogar en el universo</p>
+        </div>
+
+        <!-- Scene 6: Infinite -->
+        <div class="scene-text infinite-text" data-start="0.85" data-end="1.01">
+            <p class="text-accent text-xl heartbeat-text">Eres mi universo</p>
+            <p class="text-glow text-lg">Te amo con todo mi ser</p>
+            <p class="text-soft text-sm">en esta vida y en todas las que vengan 🩷</p>
+            <p class="date-badge">22 · 11 · 2025</p>
+            <p class="text-soft text-sm date-sub">Andábamos sin buscarnos aunque sabiendo que andábamos para encontrarnos ✦</p>
+        </div>
+    </div>
+
+    <!-- Progress Navigation -->
+    <nav class="progress-nav" id="progress-nav">
+        <div class="progress-track">
+            <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <div class="nav-dots">
+            <button class="nav-dot" data-target="0.0" title="El Vacío"><span class="dot-pip"></span></button>
+            <button class="nav-dot" data-target="0.14" title="El Origen"><span class="dot-pip"></span></button>
+            <button class="nav-dot" data-target="0.28" title="La Colisión"><span class="dot-pip"></span></button>
+            <button class="nav-dot" data-target="0.40" title="La Nebulosa"><span class="dot-pip"></span></button>
+            <button class="nav-dot" data-target="0.55" title="Las Estrellas"><span class="dot-pip"></span></button>
+            <button class="nav-dot" data-target="0.71" title="La Galaxia"><span class="dot-pip"></span></button>
+            <button class="nav-dot" data-target="0.86" title="El Infinito"><span class="dot-pip"></span></button>
+        </div>
+    </nav>
+
+    <!-- Sound Toggle -->
+    <button class="sound-btn" id="sound-btn" title="Sonido">
+        <svg class="sound-off" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+            stroke-width="1.5">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" />
+            <line x1="23" y1="9" x2="17" y2="15" />
+            <line x1="17" y1="9" x2="23" y2="15" />
+        </svg>
+        <svg class="sound-on hidden-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+            stroke-width="1.5">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" />
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+        </svg>
+    </button>
+
+    <!-- Scroll Hint -->
+    <div class="scroll-hint" id="scroll-hint">
+        <div class="scroll-mouse">
+            <div class="scroll-wheel"></div>
+        </div>
+        <p>Desliza para explorar el cosmos</p>
+    </div>
+
+    <!-- Background Music -->
+    <audio id="bg-music" src="querer-querernos-acustica.mp3" preload="auto"></audio>
+
+    <script src="cosmos.js"></script>
+</body>
+
+</html>
